@@ -3,8 +3,8 @@ A resposta pode estar no WAI-ARIA! 🎯
 
 Mas… o que é isso? O WAI (Web Accessibility Initiative) é uma recomendação da W3C que define padrões para tornar a web mais acessível. Já o ARIA (Accessible Rich Internet Applications) é uma extensão do HTML que melhora a semântica e o dinamismo da interface, permitindo que leitores de tela e outros dispositivos assistivos interpretem melhor os elementos interativos.
 
-E aqui vai um detalhe importante: acessibilidade não é só para pessoas com deficiência! 🧑‍🦯👩‍🦽
-🚀 O WAI-ARIA também ajuda:
+E aqui vai um detalhe importante: acessibilidade não é só para pessoas com deficiência!
+O WAI-ARIA também ajuda:
 ✅ Idosos 👴👵 que podem ter dificuldades com pequenas fontes ou baixa percepção de cores.
 ✅ Usuários com limitações temporárias 🤕 (ex: um braço quebrado, dificultando o uso do mouse).
 ✅ Pessoas em ambientes desafiadores 🌞 (ex: sob luz intensa, onde a tela tem pouco contraste).
