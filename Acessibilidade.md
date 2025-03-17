@@ -12,7 +12,7 @@ O WAI-ARIA também ajuda:
 Criar experiências digitais acessíveis não é apenas uma obrigação, mas uma forma de incluir e conectar mais pessoas ao seu produto.
 
 Por que o HTML Semântico Nem Sempre é Suficiente?
-O HTML 5 já tem tags semânticas como <button>, <nav>, <section>, que ajudam na acessibilidade. Mas, em elementos dinâmicos (ex: modais, carrosséis, menus expansíveis), os leitores de tela podem não interpretar corretamente. O WAI-ARIA complementa o HTML para tornar a experiência mais clara e funcional.
+O HTML 5 já tem tags semânticas como button, nav, section, que ajudam na acessibilidade. Mas, em elementos dinâmicos (ex: modais, carrosséis, menus expansíveis), os leitores de tela podem não interpretar corretamente. O WAI-ARIA complementa o HTML para tornar a experiência mais clara e funcional.
 
 🛠️ Exemplo Prático: Criando um Botão de Menu Acessível com WAI-ARIA
 Imagine que você está desenvolvendo um site e precisa criar um botão de menu expansível (tipo aqueles hambúrguer menus em sites responsivos). O desafio? Ele precisa ser acessível para todos os usuários, incluindo aqueles que utilizam teclado ou leitores de tela.
