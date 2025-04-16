@@ -11,7 +11,7 @@ Ah, e detalhe: tem tag que sem o suporte da API do navegador... é só uma casca
 ## 🧱 1. Semântica (Semantics)
 Sabe quando você olha um código e pensa: "O que essa `<div>` faz aqui?" Pois é… a **semântica** veio pra acabar com isso!
 
-Ela dá significado real às partes da página e isso não afeta a aparência visual diretamente, mas oferece uma camada de entendimento lógico e descritivo tanto para máquinas, quanto para desenvolvedores. Vamos para um exemplo prático:
+Ela dá significado real às partes da página e isso não afeta a aparência visual diretamente, mas oferece uma camada de entendimento lógico e descritivo tanto para máquinas, quanto para desenvolvedores. Vamos para um exemplo de tags:
 
 `<article>` pra um artigo
 
