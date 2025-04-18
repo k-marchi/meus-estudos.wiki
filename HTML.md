@@ -35,6 +35,29 @@ O navegador agora guarda seus dados localmente, com:
 
 Dá pra guardar preferências, manter sessões, funcionar sem internet e ainda carregar rapidamente. 
 
+## 📱 3. Acesso a Dispositivos (Device Access)
+
+Essa categoria descreve as tecnologias que possibilitam ao **navegador acessar diretamente funcionalidades do hardware do dispositivo do usuário**, como sensores, localização, câmera, microfone e vibração. 😱
+
+Exemplos do que isso permite:
+
+✅Tirar fotos direto do navegador; \
+✅Mapas com localização em tempo real;\
+✅Realidade aumentada;\
+✅Gravar áudio e vídeo;\
+✅Detectar movimentos.
+
+## 🌐 4. Conectividade (Connectivity)
+
+A conectividade representa a evolução do modelo cliente-servidor tradicional, oferecendo novos **meios de comunicação assíncrona e em tempo real com servidores ou entre navegadores.** 🤘 
+
+Ela viabiliza aplicações web interativas e instantâneas, como chats, jogos, videoconferências e monitoramento em tempo real, por meio de conexões persistentes, bidirecionais ou peer-to-peer. 
+
+Através dessas tecnologias, o **navegador ganha o poder de se manter atualizado e reativo sem a necessidade de recarregar a página ou de solicitar constantemente novas informações ao servidor.** 
+
+Demais, né!? 😝
+
+
 ## 🎞️ 5. Multimídia (Multimedia)
 
 A multimídia no HTML5 refere-se à **integração nativa** de recursos de áudio e vídeo **diretamente no navegador**, com as tags `<audio>` e `<video>`, **eliminando a dependência de plugins externos**. Só compatibilidade e controles nativos. ❤️
@@ -47,7 +70,49 @@ Você pode:
 
 Tudo fluido, padronizado e pronto pra usar!
 
+## 🧮 6. Gráficos (Graphics)
+
+A classe de gráficos em HTML5 representa a capacidade do navegador de **renderizar gráficos vetoriais ou baseados em pixels de forma programável, dinâmica e interativa.**
+
+Isso envolve duas abordagens principais:
+
+✅Canvas, que oferece uma área de desenho em bitmap controlada via JavaScript, ideal para gráficos dinâmicos, jogos e visualizações; \
+✅SVG (Scalable Vector Graphics), baseado em XML, que permite a construção de formas vetoriais que podem ser redimensionadas sem perda de qualidade. \
+
+Essa capacidade gráfica transforma o navegador em um ambiente de **renderização completo**, permitindo desde simples ilustrações até visualizações científicas e experiências tridimensionais. 💃
+
+## ⚙️ 7. Desempenho & Integração (Performance & Integration)
+
+Essa categoria trata da capacidade do **navegador de gerenciar tarefas de alto custo computacional**, otimizando o uso de recursos e garantindo que a interface do usuário permaneça fluida e responsiva.
+
+Pra rodar apps pesados como editores de imagem, jogos ou simuladores, o HTML5 trouxe:
+
+✅Web Workers: rodam scripts em paralelo sem travar a interface; \
+✅WebAssembly: código compilado de alto desempenho no navegador; \
+✅APIs de tempo e controle fino de execução.
+
+Isso tudo da muito mais fluidez para a tela!! ❤️
+
+## 🎨 8. Estilização & 3D com CSS3 (CSS3, Effects & 3D)
+
+Por último, mas não menos importante, nosso querido CSS3.
+
+Não dá pra falar de HTML5 sem citar o que o CSS3 trouxe junto:
+
+✅Gradientes, sombras, bordas arredondadas; \
+✅Transições e animações suaves; \
+✅Transformações 2D e 3D; \
+✅Media Queries: pra adaptar o visual em qualquer tela; \
+✅Layouts responsivos e modernos;
+
+Você pode criar interfaces lindas, fluidas e adaptáveis sem precisar de Photoshop ou mil imagens PNG. 😄
+
+---
+Entendeu agora por que o HTML5 é uma baita revolução para o mundo web? 😄
+
 ---
 
-## 📚 Para saber mais
-🔗 [Elementos HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements)
+## 📚 Para saber mais e referências
+🔗 [Elementos HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements) \
+🔗 [Technology Classes](https://www.w3.org/html/logo/) \
+🔗 [As oito áreas do HTML](https://www.fiap.com.br/2014/08/11/as-oito-areas-da-html5/)
